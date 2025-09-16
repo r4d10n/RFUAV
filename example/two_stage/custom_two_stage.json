@@ -1,0 +1,10 @@
+{
+    "detection_model": {
+        "model_name": "yolov5",
+        "weight_path": "runs/detect/exp1/weights/best.pt"
+    },
+    "classification_model": {
+        "cfg_path": "runs/train/exp1/config.yaml",
+        "weight_path": "runs/train/exp1/best_model.pth"
+    }
+}

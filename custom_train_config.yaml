@@ -1,0 +1,16 @@
+train: 'Dataset/train'
+val: 'Dataset/valid'
+save_path: 'runs/train/exp1'
+model : resnet18
+weights: None
+batch_size: 1
+image_size: 64
+num_classes: 2
+class_names:
+  'Drone1': 0
+  'Drone2': 1
+device: 'cpu'
+num_epochs: 2
+shuffle: True
+lr: 0.0001
+optimizer: None

@@ -1,0 +1,16 @@
+batch_size: 1
+class_names:
+  Drone1: 0
+  Drone2: 1
+device: cpu
+image_size: 64
+lr: 0.0001
+model: resnet18
+num_classes: 2
+num_epochs: 2
+optimizer: None
+save_path: runs/train/exp1
+shuffle: true
+train: Dataset/train
+val: Dataset/valid
+weights: None

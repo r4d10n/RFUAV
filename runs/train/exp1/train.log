@@ -1,0 +1,47 @@
+2025-09-12 22:47:21,886 - Train - Loading model: resnet18
+2025-09-12 22:47:24,125 - Train - resnet18 loaded onto device: cpu
+2025-09-12 22:47:24,125 - Train - Loading dataset from: Dataset/train and Dataset/valid
+2025-09-12 22:47:24,129 - Train - Saving yaml file at runs/train/exp1
+2025-09-12 22:47:24,129 - Train - Epoch [1/2] started.
+2025-09-12 22:48:29,146 - Train - Loading model: resnet18
+2025-09-12 22:48:29,399 - Train - resnet18 loaded onto device: cpu
+2025-09-12 22:48:29,399 - Train - Loading dataset from: Dataset/train and Dataset/valid
+2025-09-12 22:48:29,402 - Train - Saving yaml file at runs/train/exp1
+2025-09-12 22:48:29,402 - Train - Epoch [1/2] started.
+2025-09-12 22:48:30,915 - Train - Epoch [1/2], Train Loss: 0.9940, Train Accuracy: 20.00%
+2025-09-12 22:48:30,915 - Train - Starting validation...
+2025-09-12 22:49:35,235 - Train - Loading model: resnet18
+2025-09-12 22:49:35,480 - Train - resnet18 loaded onto device: cpu
+2025-09-12 22:49:35,480 - Train - Loading dataset from: Dataset/train and Dataset/valid
+2025-09-12 22:49:35,483 - Train - Saving yaml file at runs/train/exp1
+2025-09-12 22:49:35,483 - Train - Epoch [1/2] started.
+2025-09-12 22:49:36,206 - Train - Epoch [1/2], Train Loss: 0.7596, Train Accuracy: 60.00%
+2025-09-12 22:49:36,206 - Train - Starting validation...
+2025-09-12 22:51:45,899 - Train - Loading model: resnet18
+2025-09-12 22:51:46,146 - Train - resnet18 loaded onto device: cpu
+2025-09-12 22:51:46,146 - Train - Loading dataset from: Dataset/train and Dataset/valid
+2025-09-12 22:51:46,149 - Train - Saving yaml file at runs/train/exp1
+2025-09-12 22:51:46,149 - Train - Epoch [1/2] started.
+2025-09-12 22:51:46,766 - Train - Epoch [1/2], Train Loss: 0.8695, Train Accuracy: 40.00%
+2025-09-12 22:51:46,767 - Train - Starting validation...
+2025-09-12 22:59:01,692 - Train - Loading model: resnet18
+2025-09-12 22:59:02,561 - Train - resnet18 loaded onto device: cpu
+2025-09-12 22:59:02,562 - Train - Loading dataset from: Dataset/train and Dataset/valid
+2025-09-12 22:59:02,565 - Train - Saving yaml file at runs/train/exp1
+2025-09-12 22:59:02,565 - Train - Epoch [1/2] started.
+2025-09-12 22:59:03,394 - Train - Epoch [1/2], Train Loss: 0.1998, Train Accuracy: 100.00%
+2025-09-12 22:59:03,394 - Train - Starting validation...
+2025-09-12 23:00:08,015 - Train - Loading model: resnet18
+2025-09-12 23:00:08,268 - Train - resnet18 loaded onto device: cpu
+2025-09-12 23:00:08,268 - Train - Loading dataset from: Dataset/train and Dataset/valid
+2025-09-12 23:00:08,271 - Train - Saving yaml file at runs/train/exp1
+2025-09-12 23:00:08,271 - Train - Epoch [1/2] started.
+2025-09-12 23:00:08,638 - Train - Epoch [1/2], Train Loss: 0.7290, Train Accuracy: 50.00%
+2025-09-12 23:00:08,638 - Train - Starting validation...
+2025-09-12 23:01:09,356 - Train - Loading model: resnet18
+2025-09-12 23:01:09,606 - Train - resnet18 loaded onto device: cpu
+2025-09-12 23:01:09,606 - Train - Loading dataset from: Dataset/train and Dataset/valid
+2025-09-12 23:01:09,609 - Train - Saving yaml file at runs/train/exp1
+2025-09-12 23:01:09,609 - Train - Epoch [1/2] started.
+2025-09-12 23:01:09,899 - Train - Epoch [1/2], Train Loss: 0.7256, Train Accuracy: 0.00%
+2025-09-12 23:01:09,899 - Train - Starting validation...

@@ -156,10 +156,11 @@ class EVAMetric:
                 for _ in True, False:
                     cm.plot(normalize=_, save_dir=save_path, names=classes_name)
 
-        from topk import Accuracy
-        print('start computing the Top-k')
-        acc = Accuracy(topk=(1, 2, 3))
-        res['Top-k'] = acc(preds, labels)
+        if 'Top-k' in tasks:
+            from .topk import Accuracy
+            print('start computing the Top-k')
+            acc = Accuracy(topk=topk)
+            res['Top-k'] = acc(preds, labels)
 
         return res
 

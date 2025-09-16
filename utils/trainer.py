@@ -206,11 +206,15 @@ class Basetrainer:
                 val_total_labels.append(val_labels)
         _val_total_labels = torch.concat(val_total_labels, dim=0)
         _val_probabilities = torch.tensor(val_probabilities)
+        valid_topk = tuple(k for k in (1, 3, 5) if k < self.num_class)
+        if not valid_topk:
+            valid_topk = (1,)
+
         metrics = EVAMetric(preds=_val_probabilities.to(self.device),
                             labels=_val_total_labels,
                             num_classes=self.num_class,
-                            tasks=('f1', 'precision'),
-                            topk=(1, 3, 5),
+                            tasks=('f1', 'precision', 'Top-k'),
+                            topk=valid_topk,
                             save_path=self.save_path,
                             classes_name=self.train_set.dataset.classes)
 
